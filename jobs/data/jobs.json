@@ -16124,5 +16124,3486 @@
                 "message": "ERP processing completed and verified."
             }
         ]
+    },
+    {
+        "job_id": "JOB_20261207_134553_81F977",
+        "department_id": "conv_start",
+        "department": "Conv Start",
+        "original_filename": "Barcode.txt",
+        "storage_date": "2026-12-06",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-07T13:45:53",
+        "started_at": "2026-12-07T13:46:06",
+        "completed_at": "2026-12-07T13:46:19",
+        "saved_files": {
+            "department": "Conv Start",
+            "original_filename": "Barcode.txt",
+            "daily_folder": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06",
+            "reports_folder": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\Reports",
+            "original_txt_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\barcode(1).txt",
+            "erp_csv_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\barcode(1).csv",
+            "duplicate_details_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\Reports\\duplicate_details(1).csv",
+            "duplicate_summary_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\Reports\\duplicate_summary(1).csv",
+            "invalid_lines_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\Reports\\invalid_lines(1).csv",
+            "wrong_barcodes_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\Reports\\wrong_barcodes(1).csv",
+            "processing_summary_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\Reports\\processing_summary(1).txt",
+            "file_suffix": "(1)",
+            "total_rows": 682,
+            "unique_count": 682,
+            "duplicate_count": 0,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 682,
+            "invalid_count": 0,
+            "duplicate_count": 0,
+            "unique_count_before_validation": 682,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 682
+        },
+        "erp_result": {
+            "department": "Conv Start",
+            "csv_file": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-06\\barcode(1).csv",
+            "csv_size": 24540,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode(1).csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/constartL1.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/constartL1barcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConstartL1.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConstartL1.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConSL1finalpro.php",
+                    "processing_time_seconds": 0.67
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.67,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-07T13:45:53",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-07T13:45:53",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-07T13:45:53",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-07T13:45:53",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-07T13:45:53",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:05",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:05",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:06",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:06",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:06",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:06",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:06",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:07",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:07",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:07",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:08",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode(1).csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:11",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:11",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:11",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:18",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:18",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:18",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:18",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:19",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-07T13:46:19",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261207_134804_31A237",
+        "department_id": "conv_end",
+        "department": "Conv End",
+        "original_filename": "BARCODES.txt",
+        "storage_date": "2026-12-06",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-07T13:48:04",
+        "started_at": "2026-12-07T13:48:13",
+        "completed_at": "2026-12-07T13:48:25",
+        "saved_files": {
+            "department": "Conv End",
+            "original_filename": "BARCODES.txt",
+            "daily_folder": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06",
+            "reports_folder": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\Reports",
+            "original_txt_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 732,
+            "unique_count": 514,
+            "duplicate_count": 218,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 732,
+            "invalid_count": 0,
+            "duplicate_count": 218,
+            "unique_count_before_validation": 514,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 514
+        },
+        "erp_result": {
+            "department": "Conv End",
+            "csv_file": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-06\\barcode.csv",
+            "csv_size": 18502,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/conendL1.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/conendL1barcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConendL1.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConendL1.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConEL1finalpro.php",
+                    "processing_time_seconds": 0.68
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.68,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-07T13:48:04",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:04",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:05",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:05",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:05",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:13",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:13",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:13",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:13",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:13",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:13",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:13",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:14",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:15",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:15",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:16",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:18",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:18",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:19",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:24",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:24",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:24",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:24",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:25",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-07T13:48:25",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261208_135651_0161B5",
+        "department_id": "conv_start",
+        "department": "Conv Start",
+        "original_filename": "Barcode.txt",
+        "storage_date": "2026-12-07",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-08T13:56:51",
+        "started_at": "2026-12-08T13:57:05",
+        "completed_at": "2026-12-08T13:57:20",
+        "saved_files": {
+            "department": "Conv Start",
+            "original_filename": "Barcode.txt",
+            "daily_folder": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07",
+            "reports_folder": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\Reports",
+            "original_txt_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\barcode(1).txt",
+            "erp_csv_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\barcode(1).csv",
+            "duplicate_details_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\Reports\\duplicate_details(1).csv",
+            "duplicate_summary_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\Reports\\duplicate_summary(1).csv",
+            "invalid_lines_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\Reports\\invalid_lines(1).csv",
+            "wrong_barcodes_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\Reports\\wrong_barcodes(1).csv",
+            "processing_summary_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\Reports\\processing_summary(1).txt",
+            "file_suffix": "(1)",
+            "total_rows": 571,
+            "unique_count": 571,
+            "duplicate_count": 0,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 571,
+            "invalid_count": 0,
+            "duplicate_count": 0,
+            "unique_count_before_validation": 571,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 571
+        },
+        "erp_result": {
+            "department": "Conv Start",
+            "csv_file": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-07\\barcode(1).csv",
+            "csv_size": 20556,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode(1).csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/constartL1.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/constartL1barcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConstartL1.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConstartL1.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConSL1finalpro.php",
+                    "processing_time_seconds": 0.88
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.88,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-08T13:56:51",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-08T13:56:51",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-08T13:56:52",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-08T13:56:52",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-08T13:56:52",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:05",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:05",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:05",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:05",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:05",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:05",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:05",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:06",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:07",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:07",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:08",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode(1).csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:11",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:11",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:11",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:19",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:19",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:19",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:19",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:20",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-08T13:57:20",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261208_135808_E4C1AB",
+        "department_id": "conv_end",
+        "department": "Conv End",
+        "original_filename": "BARCODES.txt",
+        "storage_date": "2026-12-07",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-08T13:58:08",
+        "started_at": "2026-12-08T13:58:12",
+        "completed_at": "2026-12-08T13:58:20",
+        "saved_files": {
+            "department": "Conv End",
+            "original_filename": "BARCODES.txt",
+            "daily_folder": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07",
+            "reports_folder": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\Reports",
+            "original_txt_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 192,
+            "unique_count": 167,
+            "duplicate_count": 25,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 192,
+            "invalid_count": 0,
+            "duplicate_count": 25,
+            "unique_count_before_validation": 167,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 167
+        },
+        "erp_result": {
+            "department": "Conv End",
+            "csv_file": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-07\\barcode.csv",
+            "csv_size": 6012,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/conendL1.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/conendL1barcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConendL1.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConendL1.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConEL1finalpro.php",
+                    "processing_time_seconds": 0.84
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.84,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-08T13:58:08",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:08",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:08",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:08",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:08",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:12",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:12",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:12",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:12",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:12",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:12",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:12",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:14",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:14",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:14",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:15",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:16",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:16",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:16",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:19",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:19",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:19",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:19",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:20",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-08T13:58:20",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261209_085456_EE9CC8",
+        "department_id": "store_fgs",
+        "department": "Store FGS",
+        "original_filename": "BARCODES.txt",
+        "storage_date": "2026-12-08",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-09T08:54:56",
+        "started_at": "2026-12-09T08:55:13",
+        "completed_at": "2026-12-09T08:55:30",
+        "saved_files": {
+            "department": "Store FGS",
+            "original_filename": "BARCODES.txt",
+            "daily_folder": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08",
+            "reports_folder": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\Reports",
+            "original_txt_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 3392,
+            "unique_count": 874,
+            "duplicate_count": 2518,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 3392,
+            "invalid_count": 4,
+            "duplicate_count": 2518,
+            "unique_count_before_validation": 874,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 874
+        },
+        "erp_result": {
+            "department": "Store FGS",
+            "csv_file": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-08\\barcode.csv",
+            "csv_size": 31464,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/storesin.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/SINbarcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessSIN.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessSIN.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/SINfinalpro.php",
+                    "processing_time_seconds": 0.67
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.67,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-09T08:54:56",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-09T08:54:56",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-09T08:54:57",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-09T08:54:57",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-09T08:54:57",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:13",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:13",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:13",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:13",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:13",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:13",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:13",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:14",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:15",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:15",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:16",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:20",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:20",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:20",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:29",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:29",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:29",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:29",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:30",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-09T08:55:30",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261209_123224_A397AC",
+        "department_id": "final_packing",
+        "department": "Final Packing",
+        "original_filename": "Barcode.txt",
+        "storage_date": "2026-12-09",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-09T12:32:24",
+        "started_at": "2026-12-09T12:32:33",
+        "completed_at": "2026-12-09T12:32:44",
+        "saved_files": {
+            "department": "Final Packing",
+            "original_filename": "Barcode.txt",
+            "daily_folder": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09",
+            "reports_folder": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports",
+            "original_txt_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 1519,
+            "unique_count": 261,
+            "duplicate_count": 1258,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 1519,
+            "invalid_count": 0,
+            "duplicate_count": 1258,
+            "unique_count_before_validation": 261,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 261
+        },
+        "erp_result": {
+            "department": "Final Packing",
+            "csv_file": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "csv_size": 9396,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/FPbarcode.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/FPbarcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessFP.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessFP.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/FPL1finalpro.php",
+                    "processing_time_seconds": 0.93
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.93,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-09T12:32:24",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:24",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:24",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:24",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:24",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:33",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:33",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:33",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:33",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:33",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:33",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:33",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:35",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:35",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:35",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:36",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:38",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:38",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:38",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:42",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:42",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:43",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:43",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:44",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-09T12:32:44",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261209_154852_DCC61B",
+        "department_id": "conv_start",
+        "department": "Conv Start",
+        "original_filename": "Barcode.txt",
+        "storage_date": "2026-12-09",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-09T15:48:52",
+        "started_at": "2026-12-09T15:49:00",
+        "completed_at": "2026-12-09T15:49:13",
+        "saved_files": {
+            "department": "Conv Start",
+            "original_filename": "Barcode.txt",
+            "daily_folder": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09",
+            "reports_folder": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\Reports",
+            "original_txt_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 518,
+            "unique_count": 518,
+            "duplicate_count": 0,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 518,
+            "invalid_count": 0,
+            "duplicate_count": 0,
+            "unique_count_before_validation": 518,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 518
+        },
+        "erp_result": {
+            "department": "Conv Start",
+            "csv_file": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "csv_size": 18648,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/constartL1.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/constartL1barcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConstartL1.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConstartL1.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConSL1finalpro.php",
+                    "processing_time_seconds": 0.69
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.69,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-09T15:48:52",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-09T15:48:52",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-09T15:48:52",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-09T15:48:52",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-09T15:48:52",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:00",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:00",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:00",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:00",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:00",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:01",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:01",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:02",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:02",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:02",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:03",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:06",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:06",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:06",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:12",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:12",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:12",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:12",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:13",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-09T15:49:13",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261209_155115_EF8E90",
+        "department_id": "final_packing",
+        "department": "Final Packing",
+        "original_filename": "Barcode.txt",
+        "storage_date": "2026-12-09",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-09T15:51:15",
+        "started_at": "2026-12-09T15:51:21",
+        "completed_at": "2026-12-09T15:51:34",
+        "saved_files": {
+            "department": "Final Packing",
+            "original_filename": "Barcode.txt",
+            "daily_folder": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09",
+            "reports_folder": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports",
+            "original_txt_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\barcode(1).txt",
+            "erp_csv_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\barcode(1).csv",
+            "duplicate_details_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_details(1).csv",
+            "duplicate_summary_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_summary(1).csv",
+            "invalid_lines_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\invalid_lines(1).csv",
+            "wrong_barcodes_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\wrong_barcodes(1).csv",
+            "processing_summary_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\Reports\\processing_summary(1).txt",
+            "file_suffix": "(1)",
+            "total_rows": 1628,
+            "unique_count": 337,
+            "duplicate_count": 1291,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 1628,
+            "invalid_count": 0,
+            "duplicate_count": 1291,
+            "unique_count_before_validation": 337,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 337
+        },
+        "erp_result": {
+            "department": "Final Packing",
+            "csv_file": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-09\\barcode(1).csv",
+            "csv_size": 12132,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode(1).csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/FPbarcode.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/FPbarcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessFP.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessFP.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/FPL1finalpro.php",
+                    "processing_time_seconds": 0.87
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.87,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-09T15:51:15",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:15",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:15",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:15",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:15",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:21",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:21",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:21",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:21",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:22",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:22",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:22",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:23",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:23",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:23",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:24",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode(1).csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:27",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:27",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:27",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:33",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:33",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:33",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:33",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:34",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-09T15:51:34",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261209_155743_420195",
+        "department_id": "stickering",
+        "department": "Stickering",
+        "original_filename": "Barcode.txt",
+        "storage_date": "2026-12-09",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-09T15:57:43",
+        "started_at": "2026-12-09T15:57:50",
+        "completed_at": "2026-12-09T15:57:56",
+        "saved_files": {
+            "department": "Stickering",
+            "original_filename": "Barcode.txt",
+            "daily_folder": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09",
+            "reports_folder": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\Reports",
+            "original_txt_path": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 376,
+            "unique_count": 223,
+            "duplicate_count": 153,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 376,
+            "invalid_count": 0,
+            "duplicate_count": 153,
+            "unique_count_before_validation": 223,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 223
+        },
+        "erp_result": {
+            "department": "Stickering",
+            "csv_file": "F:\\Barcode\\Stickering\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "csv_size": 8028,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/stickeringbarcode.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/stickeringbarcodeprocess.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/stickeringbarcodeprocess.php"
+                },
+                "processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "response_url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessSticker.php",
+                    "processing_time_seconds": 1.86,
+                    "response_received": true,
+                    "request_submitted": true,
+                    "wait_mode": "indefinite"
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 1.86,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": "ERP processing completed successfully. ProcessSticker.php returned HTTP 200."
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-09T15:57:43",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:43",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:43",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:43",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:43",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:50",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:50",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:50",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:50",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:50",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:50",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:50",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:51",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:52",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:52",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:53",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:54",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:54",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Checking ERP processing page..."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:54",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "ERP processing page is ready."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:54",
+                "stage": "Processing",
+                "status": "running",
+                "message": "Preparing final ERP processing button..."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:55",
+                "stage": "Processing",
+                "status": "running",
+                "message": "Submitting final Stickering processing request. Waiting indefinitely for ProcessSticker.php HTTP response..."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:56",
+                "stage": "Processing",
+                "status": "running",
+                "message": "ERP processing completed successfully. ProcessSticker.php returned HTTP 200."
+            },
+            {
+                "timestamp": "2026-12-09T15:57:56",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261209_160355_99793D",
+        "department_id": "store_fgs",
+        "department": "Store FGS",
+        "original_filename": "BARCODES.txt",
+        "storage_date": "2026-12-09",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-09T16:03:55",
+        "started_at": "2026-12-09T16:04:04",
+        "completed_at": "2026-12-09T16:04:17",
+        "saved_files": {
+            "department": "Store FGS",
+            "original_filename": "BARCODES.txt",
+            "daily_folder": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09",
+            "reports_folder": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\Reports",
+            "original_txt_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 1790,
+            "unique_count": 561,
+            "duplicate_count": 1229,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 1790,
+            "invalid_count": 0,
+            "duplicate_count": 1229,
+            "unique_count_before_validation": 561,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 561
+        },
+        "erp_result": {
+            "department": "Store FGS",
+            "csv_file": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "csv_size": 20196,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/storesin.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/SINbarcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessSIN.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessSIN.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/SINfinalpro.php",
+                    "processing_time_seconds": 0.69
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.69,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-09T16:03:55",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-09T16:03:55",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-09T16:03:55",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-09T16:03:56",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-09T16:03:56",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:04",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:04",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:04",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:04",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:04",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:05",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:05",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:06",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:06",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:06",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:07",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:10",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:10",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:10",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:16",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:16",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:16",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:16",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:17",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-09T16:04:17",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261209_160634_2DF3E0",
+        "department_id": "conv_end",
+        "department": "Conv End",
+        "original_filename": "BARCODES.txt",
+        "storage_date": "2026-12-09",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-09T16:06:34",
+        "started_at": "2026-12-09T16:06:41",
+        "completed_at": "2026-12-09T16:06:51",
+        "saved_files": {
+            "department": "Conv End",
+            "original_filename": "BARCODES.txt",
+            "daily_folder": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09",
+            "reports_folder": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\Reports",
+            "original_txt_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 478,
+            "unique_count": 403,
+            "duplicate_count": 75,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 478,
+            "invalid_count": 0,
+            "duplicate_count": 75,
+            "unique_count_before_validation": 403,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 403
+        },
+        "erp_result": {
+            "department": "Conv End",
+            "csv_file": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-09\\barcode.csv",
+            "csv_size": 14508,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/conendL1.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/conendL1barcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConendL1.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConendL1.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConEL1finalpro.php",
+                    "processing_time_seconds": 0.67
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.67,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-09T16:06:34",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:34",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:35",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:35",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:35",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:41",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:41",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:41",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:41",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:41",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:41",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:41",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:42",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:43",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:43",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:44",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:46",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:46",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:46",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:50",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:50",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:50",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:50",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:51",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-09T16:06:51",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261212_155140_38F555",
+        "department_id": "final_packing",
+        "department": "Final Packing",
+        "original_filename": "Barcode2.txt",
+        "storage_date": "2026-12-12",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-12T15:51:40",
+        "started_at": "2026-12-12T15:51:49",
+        "completed_at": "2026-12-12T15:51:58",
+        "saved_files": {
+            "department": "Final Packing",
+            "original_filename": "Barcode2.txt",
+            "daily_folder": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12",
+            "reports_folder": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\Reports",
+            "original_txt_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\barcode(1).txt",
+            "erp_csv_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\barcode(1).csv",
+            "duplicate_details_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\Reports\\duplicate_details(1).csv",
+            "duplicate_summary_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\Reports\\duplicate_summary(1).csv",
+            "invalid_lines_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\Reports\\invalid_lines(1).csv",
+            "wrong_barcodes_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\Reports\\wrong_barcodes(1).csv",
+            "processing_summary_path": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\Reports\\processing_summary(1).txt",
+            "file_suffix": "(1)",
+            "total_rows": 1170,
+            "unique_count": 239,
+            "duplicate_count": 931,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 1170,
+            "invalid_count": 7,
+            "duplicate_count": 931,
+            "unique_count_before_validation": 239,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 239
+        },
+        "erp_result": {
+            "department": "Final Packing",
+            "csv_file": "F:\\Barcode\\FP-CTN(Final Packing)\\2026\\2026-12\\2026-12-12\\barcode(1).csv",
+            "csv_size": 8583,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode(1).csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/FPbarcode.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/FPbarcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessFP.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessFP.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/FPL1finalpro.php",
+                    "processing_time_seconds": 0.71
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.71,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-12T15:51:40",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:40",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:41",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:41",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:41",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:49",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:49",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:49",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:49",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:49",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:49",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:49",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:50",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:51",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:51",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:52",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode(1).csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:53",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:53",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:53",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:57",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:57",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:57",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:57",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:58",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-12T15:51:58",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261212_155405_8FCC75",
+        "department_id": "conv_start",
+        "department": "Conv Start",
+        "original_filename": "Barcode.txt",
+        "storage_date": "2026-12-12",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-12T15:54:05",
+        "started_at": "2026-12-12T15:54:11",
+        "completed_at": "2026-12-12T15:54:19",
+        "saved_files": {
+            "department": "Conv Start",
+            "original_filename": "Barcode.txt",
+            "daily_folder": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12",
+            "reports_folder": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\Reports",
+            "original_txt_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\barcode(1).txt",
+            "erp_csv_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\barcode(1).csv",
+            "duplicate_details_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\Reports\\duplicate_details(1).csv",
+            "duplicate_summary_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\Reports\\duplicate_summary(1).csv",
+            "invalid_lines_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\Reports\\invalid_lines(1).csv",
+            "wrong_barcodes_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\Reports\\wrong_barcodes(1).csv",
+            "processing_summary_path": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\Reports\\processing_summary(1).txt",
+            "file_suffix": "(1)",
+            "total_rows": 267,
+            "unique_count": 264,
+            "duplicate_count": 0,
+            "wrong_barcode_count": 3
+        },
+        "metrics": {
+            "total_rows": 267,
+            "invalid_count": 0,
+            "duplicate_count": 0,
+            "unique_count_before_validation": 267,
+            "wrong_barcode_count": 3,
+            "final_unique_count": 264
+        },
+        "erp_result": {
+            "department": "Conv Start",
+            "csv_file": "F:\\Barcode\\CONE LINE 1(Conveyer Start)\\2026\\2026-12\\2026-12-12\\barcode(1).csv",
+            "csv_size": 9504,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode(1).csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/constartL1.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/constartL1barcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConstartL1.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConstartL1.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConSL1finalpro.php",
+                    "processing_time_seconds": 0.67
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.67,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-12T15:54:05",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:05",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:06",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:06",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:06",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:11",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 3 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:11",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:11",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:11",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:11",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:11",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:11",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:12",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:13",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:13",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:14",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode(1).csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:15",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:15",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:15",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:18",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:18",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:18",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:18",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:19",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:19",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261212_155458_209A6F",
+        "department_id": "store_fgs",
+        "department": "Store FGS",
+        "original_filename": "BARCODES.txt",
+        "storage_date": "2026-12-12",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-12T15:54:58",
+        "started_at": "2026-12-12T15:55:07",
+        "completed_at": "2026-12-12T15:55:21",
+        "saved_files": {
+            "department": "Store FGS",
+            "original_filename": "BARCODES.txt",
+            "daily_folder": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12",
+            "reports_folder": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\Reports",
+            "original_txt_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 1842,
+            "unique_count": 593,
+            "duplicate_count": 1249,
+            "wrong_barcode_count": 0
+        },
+        "metrics": {
+            "total_rows": 1842,
+            "invalid_count": 0,
+            "duplicate_count": 1249,
+            "unique_count_before_validation": 593,
+            "wrong_barcode_count": 0,
+            "final_unique_count": 593
+        },
+        "erp_result": {
+            "department": "Store FGS",
+            "csv_file": "F:\\Barcode\\Stores-FGS\\2026\\2026-12\\2026-12-12\\barcode.csv",
+            "csv_size": 21348,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/storesin.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/SINbarcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessSIN.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessSIN.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/SINfinalpro.php",
+                    "processing_time_seconds": 0.66
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.66,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-12T15:54:58",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:58",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:59",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:59",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-12T15:54:59",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:07",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 0 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:07",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:07",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:07",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:07",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:07",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:08",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:09",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:09",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:09",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:10",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:13",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:13",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:13",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:20",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:20",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:20",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:20",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:21",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:21",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
+    },
+    {
+        "job_id": "JOB_20261212_155508_1F6E1E",
+        "department_id": "conv_end",
+        "department": "Conv End",
+        "original_filename": "BARCODES.txt",
+        "storage_date": "2026-12-12",
+        "status": "completed",
+        "stage": "ERP completed",
+        "progress": 100,
+        "message": "ERP processing completed and verified.",
+        "created_at": "2026-12-12T15:55:09",
+        "started_at": "2026-12-12T15:55:18",
+        "completed_at": "2026-12-12T15:55:31",
+        "saved_files": {
+            "department": "Conv End",
+            "original_filename": "BARCODES.txt",
+            "daily_folder": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12",
+            "reports_folder": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\Reports",
+            "original_txt_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\barcode.txt",
+            "erp_csv_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\barcode.csv",
+            "duplicate_details_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\Reports\\duplicate_details.csv",
+            "duplicate_summary_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\Reports\\duplicate_summary.csv",
+            "invalid_lines_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\Reports\\invalid_lines.csv",
+            "wrong_barcodes_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\Reports\\wrong_barcodes.csv",
+            "processing_summary_path": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\Reports\\processing_summary.txt",
+            "file_suffix": "",
+            "total_rows": 749,
+            "unique_count": 602,
+            "duplicate_count": 144,
+            "wrong_barcode_count": 3
+        },
+        "metrics": {
+            "total_rows": 749,
+            "invalid_count": 0,
+            "duplicate_count": 144,
+            "unique_count_before_validation": 605,
+            "wrong_barcode_count": 3,
+            "final_unique_count": 602
+        },
+        "erp_result": {
+            "department": "Conv End",
+            "csv_file": "F:\\Barcode\\FP-Out(Conveyor End)\\2026\\2026-12\\2026-12-12\\barcode.csv",
+            "csv_size": 21672,
+            "success": true,
+            "stages": {
+                "login": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/menu.php",
+                    "reused_session": false
+                },
+                "upload": {
+                    "success": true,
+                    "csv_file": "barcode.csv",
+                    "http_status": 200,
+                    "post_url": "https://erp.corvoltd.com/BarcodeRead/custom/conendL1.php",
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/conendL1barcodeprocess.php"
+                },
+                "page2_submit": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConendL1.php"
+                },
+                "intermediate_page": {
+                    "success": true,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConendL1.php"
+                },
+                "final_processing": {
+                    "success": true,
+                    "http_status": 200,
+                    "url": "https://erp.corvoltd.com/BarcodeRead/custom/ProcessConEL1finalpro.php",
+                    "processing_time_seconds": 0.68
+                }
+            },
+            "upload_http_status": 200,
+            "processing_time_seconds": 0.68,
+            "http_status": 200,
+            "completion_verified": true,
+            "message": null
+        },
+        "error": null,
+        "history": [
+            {
+                "timestamp": "2026-12-12T15:55:09",
+                "stage": "submitted",
+                "status": "preparing",
+                "message": "Job submitted."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:09",
+                "stage": "Parsing TXT",
+                "status": "preparing",
+                "message": "Reading and validating scanner records."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:09",
+                "stage": "Duplicate processing",
+                "status": "preparing",
+                "message": "Checking duplicate barcode records."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:09",
+                "stage": "Waiting for barcode validation",
+                "status": "queued",
+                "message": "Duplicate processing completed. Waiting for department validation worker."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:09",
+                "stage": "Barcode validation",
+                "status": "validating",
+                "message": "Uploading unique barcodes for validation."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:18",
+                "stage": "Removing wrong barcodes",
+                "status": "validating",
+                "message": "Validation completed. 3 wrong barcode(s) found and removed."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:18",
+                "stage": "Saving output files",
+                "status": "validating",
+                "message": "Saving original TXT and corrected CSV."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:18",
+                "stage": "Output files saved",
+                "status": "running",
+                "message": "Barcode validation completed. Corrected files saved. Starting ERP."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:18",
+                "stage": "Starting ERP",
+                "status": "running",
+                "message": "ERP automation has started."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:18",
+                "stage": "Browser",
+                "status": "running",
+                "message": "Connecting to ERP browser..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:19",
+                "stage": "Browser",
+                "status": "running",
+                "message": "ERP browser is ready."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:19",
+                "stage": "Login",
+                "status": "running",
+                "message": "Opening ERP login page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:20",
+                "stage": "Login",
+                "status": "running",
+                "message": "Submitting ERP login..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:20",
+                "stage": "Login",
+                "status": "running",
+                "message": "ERP login successful."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:20",
+                "stage": "Upload",
+                "status": "running",
+                "message": "Opening ERP CSV upload page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:21",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV barcode.csv attached. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:24",
+                "stage": "Upload",
+                "status": "running",
+                "message": "CSV upload POST received. Intermediate page opened."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:24",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Checking the second ERP page..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:24",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 is ready. Clicking Submit..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:30",
+                "stage": "Page2 Submit",
+                "status": "running",
+                "message": "Page 2 submitted. Page 3 response received."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:30",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Waiting for the Page 3 processing button..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:30",
+                "stage": "Intermediate Page",
+                "status": "running",
+                "message": "Page 3 is ready."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:30",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Starting final ERP processing..."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:31",
+                "stage": "Final Processing",
+                "status": "running",
+                "message": "Final ERP processing completed successfully."
+            },
+            {
+                "timestamp": "2026-12-12T15:55:31",
+                "stage": "ERP completed",
+                "status": "completed",
+                "message": "ERP processing completed and verified."
+            }
+        ]
     }
 ]
